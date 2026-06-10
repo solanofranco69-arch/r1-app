@@ -1,0 +1,9 @@
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+
+# Python (used only for local QR generation)
+__pycache__/
+*.pyc
+.venv/
