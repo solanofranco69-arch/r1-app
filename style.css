@@ -31,12 +31,12 @@ html, body {
   align-items: center;
   justify-content: center;
   border-radius: 14px;
-  background: #FE5F00; /* rabbit orange */
+  background: #FE5000; /* rabbit orange */
   color: #000;
   font-weight: 800;
   font-size: 26px;
   letter-spacing: 1px;
-  box-shadow: 0 0 24px rgba(254, 95, 0, 0.5);
+  box-shadow: 0 0 24px rgba(254, 80, 0, 0.5);
 }
 
 .title { font-size: 20px; font-weight: 700; }
@@ -47,7 +47,7 @@ html, body {
   font-variant-numeric: tabular-nums;
   font-size: 22px;
   font-weight: 600;
-  color: #FE5F00;
+  color: #FE5000;
   margin-top: 4px;
 }
 

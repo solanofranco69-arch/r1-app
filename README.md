@@ -11,10 +11,25 @@ Once GitHub Pages is enabled, the app is served at:
 https://solanofranco69-arch.github.io/r1-app/
 ```
 
-## Get it on the R1
+## Get it on the R1 (install as a creation)
 
-Scan **`qr.png`** (in this repo / generated locally) with the Rabbit R1 camera, or open the URL
-above in the R1 browser.
+Scan **`qr.png`** with the Rabbit R1 camera to install it as a creation.
+
+> **Important:** the R1 does *not* accept a QR that just encodes the bare URL — that scans as a
+> "non-valid creation". A valid creation QR encodes a **JSON metadata object**. This matches
+> rabbit's own QR tool ([creations-sdk → `qr/final/js/app.js`](https://github.com/rabbit-hmi-oss/creations-sdk)):
+>
+> ```json
+> {
+>   "title": "r1-app",
+>   "url": "https://solanofranco69-arch.github.io/r1-app/",
+>   "description": "A tiny hello-world creation built for the Rabbit R1.",
+>   "iconUrl": "",
+>   "themeColor": "#FE5000"
+> }
+> ```
+>
+> Regenerate the QR after changing any field with `python make_qr.py`.
 
 ## Develop
 
